@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متتبع المصاريف الذكي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>متتبع المصاريف</h2>
+        
+        <div class="balance-container">
+            <h4>رصيدك الحالي</h4>
+            <h1 id="balance">0.00$</h1>
+        </div>
+
+        <div class="inc-exp-container">
+            <div>
+                <h4>دخل</h4>
+                <p id="money-plus" class="money plus">+$0.00</p>
+            </div>
+            <div>
+                <h4>مصاريف</h4>
+                <p id="money-minus" class="money minus">-$0.00</p>
+            </div>
+        </div>
+
+        <h3>السجل</h3>
+        <ul id="list" class="list">
+            </ul>
+
+        <h3>إضافة عملية جديدة</h3>
+        <form id="form">
+            <div class="form-control">
+                <label for="text">البيان</label>
+                <input type="text" id="text" placeholder="أدخل اسم العملية..." />
+            </div>
+            <div class="form-control">
+                <label for="amount">المبلغ <br> (سالب = مصاريف، موجب = دخل)</label>
+                <input type="number" id="amount" placeholder="أدخل المبلغ...">
+            </div>
+            <button class="btn">إضافة العملية</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
